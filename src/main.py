@@ -24,8 +24,16 @@ if w == '*':
     print('неверный формат')
 elif w == '/':
   print('вы выбрали деление')
-  r = q / e
-  print(r)
+  print('введите выражение в формате: число1/число2=')
+  input_str = input()
+  if '/' in input_str and '=' in input_str:
+    parts = input_str.split('/')
+    operand1 = int(parts[0])
+    operand2 = int(parts[1].split('=')[0])
+    r = operand1 / operand2
+    print(r)
+  else:
+    print('неверный формат')
 elif w == '+':
   print('вы выбрали сложение')
   y = q + e
