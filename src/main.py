@@ -24,7 +24,7 @@ if w == '*':
     print('неверный формат')
 elif w == '/':
   print('вы выбрали деление')
-  print('введите выражение в формате: число1/число2=')
+  print('пожалуйста, введите выражение в формате: число1/число2=')
   input_str = input()
   if '/' in input_str and '=' in input_str:
     parts = input_str.split('/')
